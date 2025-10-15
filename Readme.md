@@ -1,0 +1,1 @@
+An implementation of a U-Net architecture inspired by the Deep Image Prior research paper (Ulyanov et al.) in pytorch. It supports denoising and inpainting, controlled via a single variable 'task = denoise' or 'task = inpaint'.
