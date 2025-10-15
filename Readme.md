@@ -1,9 +1,9 @@
-## Denoise and Inpainted using deep image priors
+# Denoise and Inpainted using deep image priors
 
 An implementation of a U-Net architecture inspired by the Deep Image Prior research paper (Ulyanov et al.) in pytorch. It supports denoising and inpainting, controlled via a single variable 'task = denoise' or 'task = inpaint'.
 
 
-# Task: Inpainting
+## Task: Inpainting
 
 ### Original Image
 ![Airplane_image](original_images/airplane_orginal.png)
@@ -14,7 +14,7 @@ An implementation of a U-Net architecture inspired by the Deep Image Prior resea
 ### Inpainted Image
 ![Inpainted_image](inpainted_images/airplane_inpainted.png)
 
-# Task: Denoising
+## Task: Denoising
 
 ### Original Image
 ![img_1_original](original_images/img_1.png)
